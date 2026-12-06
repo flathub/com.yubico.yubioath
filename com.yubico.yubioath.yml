@@ -36,8 +36,8 @@ modules:
       - /lib/libpcsclite.so
     sources:
       - type: archive
-        url: https://pcsclite.apdu.fr/files/pcsc-lite-2.5.2.tar.xz
-        sha256: 60a08942d8c00a1d86a3bf4c64eddbf7a5569c7c54f6904e3f07801bb5316acd
+        url: https://pcsclite.apdu.fr/files/pcsc-lite-2.5.5.tar.xz
+        sha256: 388142b5908763afacbe8fff25f50f025c30a45697e1314e0a113f2e7e6eee4d
         x-checker-data:
           type: anitya
           project-id: 2611

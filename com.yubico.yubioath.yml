@@ -59,8 +59,8 @@ modules:
       - mv com.yubico.yubioath.appdata.xml /app/share/appdata/com.yubico.yubioath.appdata.xml
     sources:
       - type: archive
-        url: https://github.com/Yubico/yubioath-flutter/releases/download/7.4.1/yubico-authenticator-7.4.1-linux.tar.gz
-        sha256: 5c8f49cf3653ae9dd3911b53ca60475b03c8c957eb7385b1bd3d49ec4767ddac
+        url: https://github.com/Yubico/yubioath-flutter/releases/download/7.5.2/yubico-authenticator-7.5.2-linux-x64.tar.gz
+        sha256: 94303a5745d181cde14adfd72d050a00561f4e779a824b8ad9c4b6ff77f82ac2
         x-checker-data:
           type: json
           url: https://api.github.com/repos/Yubico/yubioath-flutter/releases/latest

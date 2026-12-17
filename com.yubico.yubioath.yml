@@ -36,8 +36,8 @@ modules:
       - /lib/libpcsclite.so
     sources:
       - type: archive
-        url: https://pcsclite.apdu.fr/files/pcsc-lite-2.5.4.tar.xz
-        sha256: 23b1c644ab4f13269d3a9ff26734f473f622deff6ed60492171a9a25f603f078
+        url: https://pcsclite.apdu.fr/files/pcsc-lite-2.5.5.tar.xz
+        sha256: 388142b5908763afacbe8fff25f50f025c30a45697e1314e0a113f2e7e6eee4d
         x-checker-data:
           type: anitya
           project-id: 2611
@@ -59,8 +59,8 @@ modules:
       - mv com.yubico.yubioath.appdata.xml /app/share/appdata/com.yubico.yubioath.appdata.xml
     sources:
       - type: archive
-        url: https://github.com/Yubico/yubioath-flutter/releases/download/7.4.1/yubico-authenticator-7.4.1-linux.tar.gz
-        sha256: 5c8f49cf3653ae9dd3911b53ca60475b03c8c957eb7385b1bd3d49ec4767ddac
+        url: https://github.com/Yubico/yubioath-flutter/releases/download/7.5.2/yubico-authenticator-7.5.2-linux-x64.tar.gz
+        sha256: 94303a5745d181cde14adfd72d050a00561f4e779a824b8ad9c4b6ff77f82ac2
         x-checker-data:
           type: json
           url: https://api.github.com/repos/Yubico/yubioath-flutter/releases/latest

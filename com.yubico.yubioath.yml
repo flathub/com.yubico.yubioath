@@ -1,7 +1,7 @@
 app-id: com.yubico.yubioath
 runtime: org.freedesktop.Platform
 sdk: org.freedesktop.Sdk
-runtime-version: '25.08'
+runtime-version: "26.08"
 command: authenticator
 cleanup:
   - /bin/pcsc-spy
@@ -9,8 +9,8 @@ cleanup:
   - /lib/pkgconfig
   - /share/doc
   - /share/man
-  - '*.la'
-  - '*.a'
+  - "*.la"
+  - "*.a"
 finish-args:
   - --socket=fallback-x11
   - --socket=wayland
@@ -65,7 +65,8 @@ modules:
           type: json
           url: https://api.github.com/repos/Yubico/yubioath-flutter/releases/latest
           version-query: .tag_name
-          url-query: .assets[] | select(.name=="yubico-authenticator-" + $version
+          url-query:
+            .assets[] | select(.name=="yubico-authenticator-" + $version
             + "-linux-x64.tar.gz") | .browser_download_url
       - type: file
         path: com.yubico.yubioath.appdata.xml
